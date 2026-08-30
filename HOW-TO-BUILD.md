@@ -1,7 +1,7 @@
 # Cytometry Wiki — build & publish
 
 Quartz site for `fcm-panel-wiki/`. Published at
-**https://cytometry-wiki.osandac.workers.dev** via Cloudflare, which builds from
+**https://cytometry-wiki.pages.dev** via Cloudflare Pages, which builds from
 **https://github.com/OsandaC/cytometry-wiki** on every push to `main`.
 
 ## What is and is not published
