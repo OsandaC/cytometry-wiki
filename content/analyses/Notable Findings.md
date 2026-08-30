@@ -6,8 +6,6 @@ updated: 2026-08-30
 sources: 0
 ---
 
-# Notable Findings
-
 A single running page collecting observations worth returning to. Not a summary of everything
 ingested — a curated list.
 

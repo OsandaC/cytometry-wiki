@@ -1,10 +1,12 @@
 ---
+title: Master Index
 type: index
 created: 2026-08-30
 updated: 2026-08-30
 ---
 
-# Index
+<!-- No H1 below: Quartz renders the frontmatter `title` as the page heading, so a
+     body H1 would print the heading twice. Same applies to every published page. -->
 
 Master catalog of every page in this wiki, with a one-line summary each. Read first when answering a
 question. **Source counts are reconciled from page frontmatter, never incremented** — see

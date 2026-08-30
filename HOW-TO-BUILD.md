@@ -1,7 +1,7 @@
 # Cytometry Wiki — build & publish
 
 Quartz site for `fcm-panel-wiki/`. Published at
-**https://cytometry-wiki.pages.dev** via Cloudflare Pages, which builds from
+**https://cytometry-wiki.osandac.workers.dev** via Cloudflare, which builds from
 **https://github.com/OsandaC/cytometry-wiki** on every push to `main`.
 
 ## What is and is not published
@@ -70,5 +70,5 @@ The Pages project builds from the GitHub repo. Settings:
 `public/` is gitignored — Cloudflare runs the build itself from source.
 
 **If the Pages project is named anything other than `cytometry-wiki`**, update `baseUrl` in
-`quartz.config.ts` to match the real `*.pages.dev` hostname. RSS, sitemap and Open Graph links are
+`quartz.config.ts` to match the real deployed hostname. RSS, sitemap and Open Graph links are
 generated from `baseUrl`; if it is wrong they point at a host that does not exist.
